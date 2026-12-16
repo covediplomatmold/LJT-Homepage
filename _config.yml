@@ -8,7 +8,7 @@ title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : &description "Junteng Liu's academic portfolio"
 url                      : https://covediplomatmold.github.io/LJT-Homepage
-baseurl                  : "/LJT-Homepage"
+baseurl                  : ""
 repository               : "covediplomatmold/LJT-Homepage"
 
 author:
